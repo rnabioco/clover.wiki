@@ -19,7 +19,7 @@ wget https://raw.githubusercontent.com/UCSC-LoweLab/tRNAscan-SE/refs/heads/maste
 Next, we use infernal to align a fasta file of tRNA sequences to the model. cmalign emits sequences in Stockholm format:
 
 ```bash
-cmalign TRNAinf-euk.cm <fasta> > trnas.TRNAinf-euk.sto
+cmalign TRNAinf-euk.cm yeast/trna-ref.fa.gz > yeast/trna-ref.sto
 ```
 
 ## Reformat the Stockholm file
@@ -27,5 +27,9 @@ cmalign TRNAinf-euk.cm <fasta> > trnas.TRNAinf-euk.sto
 Finally, we use `esl-reformat` (typically installed with infernal) to convert from Stockholm to AFA format:
 
 ```bash
-esl-reformat afa trnas.TRNAinf-euk.sto > trnas.TRNAinf-euk.afa
+esl-reformat afa yeast/trna-ref.sto > yeast/trna-ref.afa
 ```
+
+## TODO
+
+- [ ] Example using in `plot_heatmap()`.
