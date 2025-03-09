@@ -11,7 +11,7 @@ Install infernal using [source](https://github.com/EddyRivasLab/infernal#to-down
 First, we need a covariance model. [tRNAscan-SE](https://github.com/UCSC-LoweLab/tRNAscan-SE/tree/master/lib/models) provides pre-built covariance models for use with infernal. We'll start with the generic eukaryotic nuclear model:
 
 ```bash
-wget https://github.com/UCSC-LoweLab/tRNAscan-SE/blob/master/lib/models/TRNAinf-euk.cm
+wget https://raw.githubusercontent.com/UCSC-LoweLab/tRNAscan-SE/refs/heads/master/lib/models/TRNAinf-euk.cm
 ```
 
 ## Align tRNA sequences to the model
