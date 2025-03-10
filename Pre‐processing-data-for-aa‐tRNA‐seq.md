@@ -1,0 +1,2 @@
+- [Snakemake pipeline](https://github.com/rnabioco/aa-tRNA-seq-pipeline)
+- [Sequence to structure](https://github.com/rnabioco/clover/wiki/Creating-a-sequence-to-structure-file)
